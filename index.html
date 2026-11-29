@@ -6,10 +6,21 @@
     <meta charset="utf-8">
     <meta name="description" content="Interactive 3D violin model">
     <meta name="viewport" content="width=device-width, initial-scale=1">
+
     <link type="text/css" href="./styles.css" rel="stylesheet"/>
+
+    <style>
+      model-viewer {
+        touch-action: none;
+        pointer-events: auto;
+        width: 100%;
+        height: 100vh;
+      }
+    </style>
   </head>
 
   <body>
+
     <model-viewer
       src="Oklahoma_02.glb"
       camera-controls
@@ -17,7 +28,7 @@
       poster="poster.webp"
       shadow-intensity="0.5"
       shadow-softness="0.8"
-      touch-action="pan-y">
+      touch-action="none">
 
       <div class="progress-bar hide" slot="progress-bar">
         <div class="update-bar"></div>
